@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalyana Utsavam — Premier Event Management in Kerala</title>
+    <meta name="description" content="Kalyana Utsavam crafts extraordinary events in Kerala — weddings, corporate gatherings, and cultural celebrations rooted in tradition and elevated by elegance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="main-nav">
+        <a href="#" class="nav__logo">
+            <div class="nav__logo-icon">
+                <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M25 5C25 5 10 15 10 28C10 36 17 43 25 43C33 43 40 36 40 28C40 15 25 5 25 5Z" fill="currentColor" opacity="0.9"/>
+                    <path d="M25 20C25 20 18 26 18 32C18 36 21 39 25 39C29 39 32 36 32 32C32 26 25 20 25 20Z" fill="#F7F5F1" opacity="0.7"/>
+                </svg>
+            </div>
+        </a>
+        <button class="nav__menu-btn" id="menuBtn" aria-label="Open Menu">MENU</button>
+    </nav>
+
+    <!-- FULL SCREEN MENU OVERLAY -->
+    <div class="menu-overlay" id="menuOverlay">
+        <button class="menu-overlay__close" id="menuClose" aria-label="Close Menu">
+            <span></span><span></span>
+        </button>
+        <div class="menu-overlay__inner">
+            <div class="menu-overlay__links">
+                <a href="#about" class="menu-link" data-preview="hero-bg.png">About Us</a>
+                <a href="#services" class="menu-link" data-preview="wedding-event.png">Weddings</a>
+                <a href="#services" class="menu-link" data-preview="corporate-event.png">Corporate Events</a>
+                <a href="#gallery" class="menu-link" data-preview="nature-venue.png">Gallery</a>
+                <a href="#contact" class="menu-link">Contact</a>
+            </div>
+            <div class="menu-overlay__contact">
+                <div class="menu-contact-item">
+                    <span class="menu-contact-label">Phone</span>
+                    <a href="tel:+919876543210">+91 98765 43210</a>
+                </div>
+                <div class="menu-contact-item">
+                    <span class="menu-contact-label">WhatsApp</span>
+                    <a href="https://wa.me/919876543210">Chat with us</a>
+                </div>
+                <div class="menu-contact-item">
+                    <span class="menu-contact-label">Email</span>
+                    <a href="mailto:hello@kalyanaUtsavam.in">hello@kalyanaUtsavam.in</a>
+                </div>
+            </div>
+            <div class="menu-overlay__illustration">
+                <!-- SVG Floral Illustration -->
+                <svg viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="floral-svg">
+                    <path d="M100 280 Q100 200 100 150" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+                    <path d="M100 150 Q80 120 60 110" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <path d="M100 160 Q120 130 140 120" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <path d="M100 180 Q75 160 55 165" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <path d="M100 180 Q125 160 145 165" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <circle cx="60" cy="108" r="8" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <circle cx="60" cy="108" r="4" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.4"/>
+                    <circle cx="140" cy="118" r="8" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <circle cx="55" cy="163" r="6" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <circle cx="145" cy="163" r="6" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <path d="M100 150 Q90 130 85 110 Q80 95 90 90 Q100 85 103 100 Q106 115 100 130" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.4"/>
+                    <!-- Lotus at top -->
+                    <path d="M100 80 Q95 65 100 55 Q105 65 100 80Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <path d="M100 80 Q88 70 85 58 Q93 55 100 80Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <path d="M100 80 Q112 70 115 58 Q107 55 100 80Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                    <path d="M100 80 Q82 78 78 68 Q85 62 100 80Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.4"/>
+                    <path d="M100 80 Q118 78 122 68 Q115 62 100 80Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.4"/>
+                    <circle cx="100" cy="75" r="5" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.4"/>
+                </svg>
+            </div>
+        </div>
+        <div class="menu-overlay__preview" id="menuPreview">
+            <img src="" alt="" id="previewImg"/>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero__images">
+            <div class="hero__img hero__img--main">
+                <img src="hero-bg.png" alt="Kerala backwaters at golden hour" />
+            </div>
+            <div class="hero__img hero__img--secondary">
+                <img src="wedding-event.png" alt="Kerala traditional wedding" />
+            </div>
+        </div>
+        <div class="hero__content">
+            <p class="hero__tagline">God's Own Country</p>
+            <h1 class="hero__title">
+                Kalyana Utsavam<br>
+                <em>is magic, tradition,<br>nature, and love.</em>
+            </h1>
+            <a href="#about" class="hero__cta">Discover Our Story ↓</a>
+        </div>
+        <div class="hero__scroll-hint">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- INTRO / ABOUT SECTION -->
+    <section class="intro" id="about">
+        <div class="intro__container">
+            <div class="intro__text-block">
+                <span class="section-label">About Us</span>
+                <h2 class="intro__heading">Where Kerala's heart<br>beats in every event</h2>
+                <p class="intro__body">
+                    Nestled in the lush landscapes of Kerala — from the coconut-fringed backwaters of Alleppey to the mist-clad hills of Munnar — we craft moments that are steeped in the soul of this land. Every event we create is a celebration of culture, nature, and the warm spirit of Kerala's people.
+                </p>
+                <a href="#services" class="text-link">Explore Our Services →</a>
+            </div>
+            <div class="intro__image-block">
+                <div class="intro__img-wrap img-tilt">
+                    <img src="nature-venue.png" alt="Kerala hillside venue" />
+                </div>
+                <div class="intro__script">
+                    <em>"those who experience us,<br>always return"</em>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="services__header">
+            <span class="section-label">What We Do</span>
+            <h2 class="services__heading">Every occasion, crafted<br>with devotion</h2>
+        </div>
+        <div class="services__grid">
+            <div class="service-card" id="service-weddings">
+                <div class="service-card__img">
+                    <img src="wedding-event.png" alt="Kerala Weddings" />
+                </div>
+                <div class="service-card__content">
+                    <div class="service-card__number">01</div>
+                    <h3 class="service-card__title">Weddings</h3>
+                    <p class="service-card__desc">From intimate traditional Kerala ceremonies to grand destination weddings. We weave jasmine, gold, and love into every detail — pookkalam, sadhya, and all.</p>
+                    <a href="#contact" class="service-card__link">Enquire →</a>
+                </div>
+            </div>
+            <div class="service-card service-card--alt" id="service-corporate">
+                <div class="service-card__content">
+                    <div class="service-card__number">02</div>
+                    <h3 class="service-card__title">Corporate Events</h3>
+                    <p class="service-card__desc">Product launches, conferences, team retreats — we set the stage for your brand's story in venues that reflect Kerala's natural grandeur and modern sophistication.</p>
+                    <a href="#contact" class="service-card__link">Enquire →</a>
+                </div>
+                <div class="service-card__img">
+                    <img src="corporate-event.png" alt="Corporate Events Kerala" />
+                </div>
+            </div>
+            <div class="service-card" id="service-cultural">
+                <div class="service-card__img">
+                    <img src="nature-venue.png" alt="Cultural Celebrations" />
+                </div>
+                <div class="service-card__content">
+                    <div class="service-card__number">03</div>
+                    <h3 class="service-card__title">Cultural Celebrations</h3>
+                    <p class="service-card__desc">Onam, Vishu, Thrissur Pooram celebrations, sangeetham nights — Kerala's vibrant festivals deserve nothing less than a masterful production.</p>
+                    <a href="#contact" class="service-card__link">Enquire →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS / NUMBERS SECTION -->
+    <section class="stats-section">
+        <div class="stats-section__inner">
+            <div class="stat-item">
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-label">Events Crafted</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="12">0</div>
+                <div class="stat-label">Years of Excellence</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="14">0</div>
+                <div class="stat-label">Districts Served</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="98">0</div>
+                <div class="stat-label">% Happy Clients</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery" id="gallery">
+        <div class="gallery__header">
+            <span class="section-label">Gallery</span>
+            <h2 class="gallery__heading">A glimpse of our work</h2>
+        </div>
+        <div class="gallery__grid">
+            <div class="gallery-item gallery-item--tall">
+                <img src="wedding-event.png" alt="Kerala wedding decor" />
+                <div class="gallery-item__overlay">
+                    <span>Traditional Wedding</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="hero-bg.png" alt="Kerala backwaters venue" />
+                <div class="gallery-item__overlay">
+                    <span>Backwater Venue</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="corporate-event.png" alt="Corporate event" />
+                <div class="gallery-item__overlay">
+                    <span>Corporate Gala</span>
+                </div>
+            </div>
+            <div class="gallery-item gallery-item--wide">
+                <img src="nature-venue.png" alt="Hillside venue" />
+                <div class="gallery-item__overlay">
+                    <span>Munnar Hills Celebration</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="testimonials__inner">
+            <span class="section-label">Kind Words</span>
+            <div class="testimonials__slider" id="testimonialSlider">
+                <div class="testimonial active">
+                    <blockquote>"Kalyana Utsavam turned our wedding into something out of a dream. Every detail was perfect — the floral arrangements, the lighting, the sadhya. Our guests still talk about it."</blockquote>
+                    <cite>— Priya & Arjun, Thrissur</cite>
+                </div>
+                <div class="testimonial">
+                    <blockquote>"For our company's annual retreat in Munnar, they orchestrated an experience that was both professional and deeply rooted in Kerala's culture. Truly exceptional."</blockquote>
+                    <cite>— Rajesh Menon, CEO — TechSpire India</cite>
+                </div>
+                <div class="testimonial">
+                    <blockquote>"From the first consultation to the final goodbye, the Kalyana Utsavam team made us feel like our event was the most important thing in the world. Because to them, it was."</blockquote>
+                    <cite>— Anjali Nair, Kochi</cite>
+                </div>
+            </div>
+            <div class="testimonials__dots">
+                <button class="dot active" data-index="0" aria-label="Testimonial 1"></button>
+                <button class="dot" data-index="1" aria-label="Testimonial 2"></button>
+                <button class="dot" data-index="2" aria-label="Testimonial 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="contact__container">
+            <div class="contact__left">
+                <span class="section-label">Let's Create Together</span>
+                <h2 class="contact__heading">Tell us about<br>your dream event</h2>
+                <p class="contact__intro">Whether it's a grand Kerala wedding or an intimate gathering, we'd love to bring your vision to life. Get in touch and let's begin crafting something extraordinary.</p>
+                <div class="contact__details">
+                    <div class="contact-detail-item">
+                        <span class="contact-detail-label">Call Us</span>
+                        <a href="tel:+919876543210">+91 98765 43210</a>
+                    </div>
+                    <div class="contact-detail-item">
+                        <span class="contact-detail-label">Email Us</span>
+                        <a href="mailto:hello@kalyanaUtsavam.in">hello@kalyanaUtsavam.in</a>
+                    </div>
+                    <div class="contact-detail-item">
+                        <span class="contact-detail-label">Location</span>
+                        <span>Kochi, Kerala, India</span>
+                    </div>
+                </div>
+            </div>
+            <div class="contact__right">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Priya Nair" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="hello@example.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="event-type">Type of Event</label>
+                        <select id="event-type" name="event-type" required>
+                            <option value="" disabled selected>Select event type</option>
+                            <option value="wedding">Wedding</option>
+                            <option value="corporate">Corporate Event</option>
+                            <option value="cultural">Cultural Celebration</option>
+                            <option value="social">Social Gathering</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" />
+                    </div>
+                    <div class="form-group form-group--full">
+                        <label for="message">Tell Us More</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Share your vision, guest count, venue preferences..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit" id="formSubmit">
+                        <span>Send Your Vision</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="footer__brand">
+                <div class="footer__logo-icon">
+                    <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M25 5C25 5 10 15 10 28C10 36 17 43 25 43C33 43 40 36 40 28C40 15 25 5 25 5Z" fill="currentColor" opacity="0.9"/>
+                        <path d="M25 20C25 20 18 26 18 32C18 36 21 39 25 39C29 39 32 36 32 32C32 26 25 20 25 20Z" fill="#1a2e1a" opacity="0.7"/>
+                    </svg>
+                </div>
+                <h3 class="footer__brand-name">Kalyana Utsavam</h3>
+                <p class="footer__tagline-text">Premier Event Management — Kerala</p>
+            </div>
+            <div class="footer__illustration">
+                <svg viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="footer-botanical">
+                    <!-- Palm tree left -->
+                    <path d="M60 180 Q62 140 65 110" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.4"/>
+                    <path d="M65 110 Q50 90 35 95" stroke="currentColor" stroke-width="1" fill="none" opacity="0.4"/>
+                    <path d="M65 110 Q55 80 60 60" stroke="currentColor" stroke-width="1" fill="none" opacity="0.4"/>
+                    <path d="M65 110 Q80 90 95 95" stroke="currentColor" stroke-width="1" fill="none" opacity="0.4"/>
+                    <path d="M65 110 Q75 85 85 75" stroke="currentColor" stroke-width="1" fill="none" opacity="0.4"/>
+                    <path d="M65 110 Q45 100 30 105" stroke="currentColor" stroke-width="1" fill="none" opacity="0.3"/>
+                    <!-- Boat on water -->
+                    <path d="M110 155 Q150 145 190 155 Q195 165 105 165 Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.3"/>
+                    <path d="M150 155 L150 130" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.3"/>
+                    <path d="M150 130 Q165 140 180 145" stroke="currentColor" stroke-width="0.7" fill="none" opacity="0.3"/>
+                    <!-- Water ripples -->
+                    <path d="M100 170 Q150 165 200 170" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.2"/>
+                    <path d="M90 175 Q150 168 210 175" stroke="currentColor" stroke-width="0.5" fill="none" opacity="0.15"/>
+                    <!-- Palm tree right -->
+                    <path d="M240 180 Q238 140 235 110" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.4"/>
+                    <path d="M235 110 Q250 90 265 95" stroke="currentColor" stroke-width="1" fill="none" opacity="0.4"/>
+                    <path d="M235 110 Q245 80 240 60" stroke="currentColor" stroke-width="1" fill="none" opacity="0.4"/>
+                    <path d="M235 110 Q220 90 205 95" stroke="currentColor" stroke-width="1" fill="none" opacity="0.4"/>
+                    <!-- Lotus -->
+                    <circle cx="150" cy="90" r="2" stroke="currentColor" fill="none" opacity="0.4"/>
+                    <path d="M150 92 Q145 80 150 72 Q155 80 150 92Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.4"/>
+                    <path d="M150 92 Q140 84 137 74 Q145 70 150 92Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.4"/>
+                    <path d="M150 92 Q160 84 163 74 Q155 70 150 92Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.4"/>
+                </svg>
+            </div>
+        </div>
+        <div class="footer__middle">
+            <div class="footer__nav-group">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Weddings</a></li>
+                    <li><a href="#services">Corporate Events</a></li>
+                    <li><a href="#services">Cultural Celebrations</a></li>
+                    <li><a href="#services">Social Gatherings</a></li>
+                </ul>
+            </div>
+            <div class="footer__nav-group">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer__nav-group">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                    <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+                    <li><a href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp</a></li>
+                </ul>
+            </div>
+            <div class="footer__nav-group footer__nav-group--contact">
+                <h4>Find Us</h4>
+                <address>
+                    Marine Drive, Kochi<br>
+                    Kerala — 682 031, India<br>
+                    <a href="tel:+919876543210">+91 98765 43210</a>
+                </address>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copy">© 2025 Kalyana Utsavam. All rights reserved.</p>
+            <p class="footer__made">Made with love in Kerala 🌿</p>
+        </div>
+    </footer>
+
+    <!-- Form success notification -->
+    <div class="toast" id="toast">
+        <span>✓ Your message has been sent! We'll be in touch soon.</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
